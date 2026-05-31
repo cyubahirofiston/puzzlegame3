@@ -147,7 +147,7 @@ function checkWin(){
 
     <!-- TOP TITLE -->
     <h1 class="game-name">
- <U>leandre  @Puzzle Game</U> 
+ <U>fiston @Puzzle Game</U> 
     </h1>
 
     <!-- MAIN TITLE -->
